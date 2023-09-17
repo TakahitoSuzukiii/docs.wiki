@@ -1,7 +1,5 @@
 ### 原理・原則
 - [原理・原則](https://qiita.com/hirokidaichi/items/d6c473d8011bd9330e63 "原理・原則")
-> コメント
->> コメント
 ## 命名規則
 - [命名規則](https://qiita.com/rokumura7/items/cb6302102f5805996ef9 "命名規則")
 ## 標準規格
