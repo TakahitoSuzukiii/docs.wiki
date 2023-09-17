@@ -19,7 +19,7 @@
 - [bdd ginkgo](https://qiita.com/sky0621/items/10eab1ea349845875ef7 "bdd ginkgo")
 - [bdd ginkgo gomega](https://zenn.dev/zoetro/books/testing-kubernetes-operator/viewer/basics "bdd ginkgo gomega")
 - [gobdd](https://github.com/go-bdd/gobdd "gobdd")
-## いいい
+## reflection
 - [reflection](https://go.dev/blog/laws-of-reflection "reflection")
 - [reflect](https://pkg.go.dev/reflect "reflect")
 - [Typed-nil](https://qiita.com/zr_tex8r/items/964415e71db0680bfe4e "Typed-nil")
