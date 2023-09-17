@@ -7,7 +7,8 @@
 - [spec](https://go.dev/ref/spec "spec")
 - [gc](https://go.dev/doc/gc-guide "gc")
 - [effective go](https://go.dev/doc/effective_go "effective go")
-- [go kit](https://github.com/go-kit/examples/tree/master/shipping "go kit")
+- [gokit](https://gokit.io/ "gokit")
+- [go kit](https://github.com/go-kit/kit "go kit")
 - [web framework](https://pkg.go.dev/github.com/mingrammer/go-web-framework-stars "web framework")
 - [benchmark](https://github.com/smallnest/go-web-framework-benchmark "benchmark")
 ## statics analysis
