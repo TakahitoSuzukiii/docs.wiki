@@ -1,15 +1,25 @@
-doc https://go.dev/doc/
-cloud service https://go.dev/solutions/cloud
-package https://pkg.go.dev/
-play ground https://go.dev/play/
-spec https://go.dev/ref/spec
-standard library https://pkg.go.dev/std
-effective go https://go.dev/doc/effective_go
-go kit https://github.com/go-kit/examples/tree/master/shipping
-web framework https://pkg.go.dev/github.com/mingrammer/go-web-framework-stars
-benchmark https://github.com/smallnest/go-web-framework-benchmark
-statics code analysis
-https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck
-https://pkg.go.dev/cmd/vet
-security go-routine https://go.dev/doc/articles/race_detector
-test https://go.dev/security/fuzz/
+## Go
+- [doc](https://go.dev/doc "doc")
+- [cloud service](https://go.dev/solutions/cloud "cloud service")
+- [package](https://pkg.go.dev "package")
+- [play ground](https://go.dev/play "play ground")
+- [standard library](https://pkg.go.dev/std "standard library")
+- [spec](https://go.dev/ref/spec "spec")
+- [gc](https://go.dev/doc/gc-guide "gc")
+- [effective go](https://go.dev/doc/effective_go "effective go")
+- [go kit](https://github.com/go-kit/examples/tree/master/shipping "go kit")
+- [web framework](https://pkg.go.dev/github.com/mingrammer/go-web-framework-stars "web framework")
+- [benchmark](https://github.com/smallnest/go-web-framework-benchmark "benchmark")
+## statics analysis
+- [govulncheck](https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck "govulncheck")
+- [vet](https://pkg.go.dev/cmd/vet "vet")
+## test
+- [fuzz](https://go.dev/security/fuzz/ "fuzz")
+- [ginkgo](https://github.com/onsi/ginkgo "ginkgo")
+- [bdd ginkgo](https://qiita.com/sky0621/items/10eab1ea349845875ef7 "bdd ginkgo")
+- [bdd ginkgo gomega](https://zenn.dev/zoetro/books/testing-kubernetes-operator/viewer/basics "bdd ginkgo gomega")
+- [gobdd](https://github.com/go-bdd/gobdd "gobdd")
+## いいい
+- [reflection](https://go.dev/blog/laws-of-reflection "reflection")
+- [reflect](https://pkg.go.dev/reflect "reflect")
+- [Typed-nil](https://qiita.com/zr_tex8r/items/964415e71db0680bfe4e "Typed-nil")
