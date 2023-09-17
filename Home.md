@@ -1,4 +1,4 @@
-## 原理・原則
+### 原理・原則
 - [原理・原則](https://qiita.com/hirokidaichi/items/d6c473d8011bd9330e63 "原理・原則")
 > コメント
 >> コメント
