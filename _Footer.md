@@ -15,8 +15,8 @@
 ## 技術
 - [アルゴリズム](https://github.com/TakahitoSuzukiii/docs/wiki/アルゴリズム "アルゴリズム")
 - [OS&Linux](https://github.com/TakahitoSuzukiii/docs/wiki/OS&Linux "OS&Linux")
-- [技術関連](https://github.com/TakahitoSuzukiii/docs/wiki/技術関連 "技術関連")
 - [自動生成](https://github.com/TakahitoSuzukiii/docs/wiki/自動生成 "自動生成")
+- [技術関連](https://github.com/TakahitoSuzukiii/docs/wiki/技術関連 "技術関連")
 ## その他
 - [マネジメント](https://github.com/TakahitoSuzukiii/docs/wiki/マネジメント "マネジメント")
 - [その他](https://github.com/TakahitoSuzukiii/docs/wiki/その他 "その他")
