@@ -11,6 +11,7 @@
 - [go kit](https://github.com/go-kit/kit "go kit")
 - [web framework](https://pkg.go.dev/github.com/mingrammer/go-web-framework-stars "web framework")
 - [benchmark](https://github.com/smallnest/go-web-framework-benchmark "benchmark")
+- [Typed-nil](https://qiita.com/zr_tex8r/items/964415e71db0680bfe4e "Typed-nil")
 ## statics analysis
 - [govulncheck](https://pkg.go.dev/golang.org/x/vuln/cmd/govulncheck "govulncheck")
 - [vet](https://pkg.go.dev/cmd/vet "vet")
@@ -23,4 +24,3 @@
 ## reflection
 - [reflection](https://go.dev/blog/laws-of-reflection "reflection")
 - [reflect](https://pkg.go.dev/reflect "reflect")
-- [Typed-nil](https://qiita.com/zr_tex8r/items/964415e71db0680bfe4e "Typed-nil")
