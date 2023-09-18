@@ -8,7 +8,7 @@
 - [Go](https://github.com/TakahitoSuzukiii/docs/wiki/Go "Go")
 - [C&CPlus2](https://github.com/TakahitoSuzukiii/docs/wiki/C&CPlus2 "C&CPlus2")
 - [Java](https://github.com/TakahitoSuzukiii/docs/wiki/Java "Java")
-- [python](https://github.com/TakahitoSuzukiii/docs/wiki/python "python")
+- [Python](https://github.com/TakahitoSuzukiii/docs/wiki/Python "Python")
 ## 設計
 - [仕様書](https://github.com/TakahitoSuzukiii/docs/wiki/仕様書 "仕様書")
 - [システム設計](https://github.com/TakahitoSuzukiii/docs/wiki/システム設計 "システム設計")
