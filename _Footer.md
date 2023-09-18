@@ -2,7 +2,7 @@
 - [HTML&CSS](https://github.com/TakahitoSuzukiii/docs/wiki/HTML&CSS "HTML&CSS")
 - [JavaScript&Typescript](https://github.com/TakahitoSuzukiii/docs/wiki/JavaScript&Typescript "JavaScript&Typescript")
 - [angular](https://github.com/TakahitoSuzukiii/docs/wiki/angular "angular")
-- [react](https://github.com/TakahitoSuzukiii/docs/wiki/react "react")
+- [React](https://github.com/TakahitoSuzukiii/docs/wiki/React "React")
 - [flutter](https://github.com/TakahitoSuzukiii/docs/wiki/flutter "flutter")
 - [react native](https://github.com/TakahitoSuzukiii/docs/wiki/react-native "react native")
 - [Go](https://github.com/TakahitoSuzukiii/docs/wiki/Go "Go")
