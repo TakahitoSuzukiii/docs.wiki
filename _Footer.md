@@ -2,9 +2,13 @@
 - [HTML&CSS](https://github.com/TakahitoSuzukiii/docs/wiki/HTML&CSS "HTML&CSS")
 - [JavaScript&Typescript](https://github.com/TakahitoSuzukiii/docs/wiki/JavaScript&Typescript "JavaScript&Typescript")
 - [angular](https://github.com/TakahitoSuzukiii/docs/wiki/angular "angular")
+- [react](https://github.com/TakahitoSuzukiii/docs/wiki/react "react")
+- [flutter](https://github.com/TakahitoSuzukiii/docs/wiki/flutter "flutter")
+- [react native](https://github.com/TakahitoSuzukiii/docs/wiki/angular "react native")
 - [Go](https://github.com/TakahitoSuzukiii/docs/wiki/Go "Go")
 - [C&CPlus2](https://github.com/TakahitoSuzukiii/docs/wiki/C&CPlus2 "C&CPlus2")
 - [Java](https://github.com/TakahitoSuzukiii/docs/wiki/Java "Java")
+- [python](https://github.com/TakahitoSuzukiii/docs/wiki/python "python")
 ## 設計
 - [仕様書](https://github.com/TakahitoSuzukiii/docs/wiki/仕様書 "仕様書")
 - [システム設計](https://github.com/TakahitoSuzukiii/docs/wiki/システム設計 "システム設計")
