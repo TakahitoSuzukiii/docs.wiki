@@ -1,10 +1,10 @@
 ## 言語とフレームワーク
 - [HTML&CSS](https://github.com/TakahitoSuzukiii/docs/wiki/HTML&CSS "HTML&CSS")
 - [JavaScript&Typescript](https://github.com/TakahitoSuzukiii/docs/wiki/JavaScript&Typescript "JavaScript&Typescript")
-- [angular](https://github.com/TakahitoSuzukiii/docs/wiki/angular "angular")
+- [Angular](https://github.com/TakahitoSuzukiii/docs/wiki/Angular "Angular")
 - [React](https://github.com/TakahitoSuzukiii/docs/wiki/React "React")
-- [ReactNative](https://github.com/TakahitoSuzukiii/docs/wiki/react-native "ReactNative")
-- [flutter](https://github.com/TakahitoSuzukiii/docs/wiki/flutter "flutter")
+- [ReactNative](https://github.com/TakahitoSuzukiii/docs/wiki/ReactNative "ReactNative")
+- [Flutter](https://github.com/TakahitoSuzukiii/docs/wiki/Flutter "Flutter")
 - [Go](https://github.com/TakahitoSuzukiii/docs/wiki/Go "Go")
 - [C&CPlus2](https://github.com/TakahitoSuzukiii/docs/wiki/C&CPlus2 "C&CPlus2")
 - [Java](https://github.com/TakahitoSuzukiii/docs/wiki/Java "Java")
