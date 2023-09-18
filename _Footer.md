@@ -4,7 +4,7 @@
 - [angular](https://github.com/TakahitoSuzukiii/docs/wiki/angular "angular")
 - [react](https://github.com/TakahitoSuzukiii/docs/wiki/react "react")
 - [flutter](https://github.com/TakahitoSuzukiii/docs/wiki/flutter "flutter")
-- [react native](https://github.com/TakahitoSuzukiii/docs/wiki/angular "react native")
+- [react native](https://github.com/TakahitoSuzukiii/docs/wiki/react-native "react native")
 - [Go](https://github.com/TakahitoSuzukiii/docs/wiki/Go "Go")
 - [C&CPlus2](https://github.com/TakahitoSuzukiii/docs/wiki/C&CPlus2 "C&CPlus2")
 - [Java](https://github.com/TakahitoSuzukiii/docs/wiki/Java "Java")
