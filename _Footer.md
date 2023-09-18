@@ -1,4 +1,4 @@
-## 言語
+## 言語とフレームワーク
 - [HTML&CSS](https://github.com/TakahitoSuzukiii/docs/wiki/HTML&CSS "HTML&CSS")
 - [JavaScript&Typescript](https://github.com/TakahitoSuzukiii/docs/wiki/JavaScript&Typescript "JavaScript&Typescript")
 - [angular](https://github.com/TakahitoSuzukiii/docs/wiki/angular "angular")
