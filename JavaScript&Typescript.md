@@ -6,3 +6,4 @@
 ## Typescript
 - [docs](https://www.typescriptlang.org/ja/docs "docs")
 - [サバイバルTypescript](https://typescriptbook.jp "サバイバルTypescript")
+- [判別可能なユニオン型](https://typescriptbook.jp/reference/values-types-variables/discriminated-union "判別可能なユニオン型")
