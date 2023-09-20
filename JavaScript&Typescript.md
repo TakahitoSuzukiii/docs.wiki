@@ -1,6 +1,8 @@
 ## JavaScript
 - [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript "JavaScript")
-- [PWA](https://web.dev/progressive-web-apps/ "PWA")
+- [Client-side_JavaScript_frameworks](https://developer.mozilla.org/ja/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks "Client-side_JavaScript_frameworks")
+- [Server-side](https://developer.mozilla.org/ja/docs/Learn/Server-side "Server-side")
+- [PWA](https://web.dev/progressive-web-apps "PWA")
 - [Service Worker](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API "Service Worker")
 - [Debugging PWA](https://developer.chrome.com/blog/devtools-tips-18/ "Debugging PWA")
 ## Typescript
